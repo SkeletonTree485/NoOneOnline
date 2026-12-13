@@ -1,11 +1,13 @@
 /* ========================
    Fonts
 ======================== */
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
 @font-face {
     font-family: 'Pixel485';
     src: url('assets/font/Pixel485.woff2') format('woff2');
 }
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 
 /* ========================
    General Styles
@@ -24,7 +26,7 @@ body {
     text-align: center;
     background-color: #3e7b9b;
     color: white;
-    font-family: 'IBM Plex Sans', sans-serif !important;
+    font-family: 'IBM Plex Sans', sans-serif;
     text-shadow: 2.3px 2.3px rgba(0, 0, 0, 0.5);
 }
 
@@ -36,7 +38,7 @@ h1 {
     margin-bottom: 1px;
     padding: 40px; 
     color: aliceblue; 
-    font-size: xxxx-large;
+    font-size: xx-large;
 }
 
 h3 {
@@ -204,6 +206,7 @@ a:hover, .here {
     display: flex;
     align-items: center;
     gap: 5px;
+    font-family: 'IBM Plex Sans', sans-serif;
 }
 
 .top-bar a {
@@ -233,7 +236,7 @@ footer p {
     border-left: 1px solid rgba(255, 255, 255, 0.5);
     margin-left: 16px;
     padding-left: 16px;
-
+    font-family: 'Pixel485', sans-serif;
 }
 
 /* ========================
