@@ -212,6 +212,7 @@ a:hover, .here {
 .top-bar a {
     color: white;
     padding: 0 15px;
+    font-family: 'IBM Plex Sans', sans-serif;
 }
 
 .top-bar a:hover {
