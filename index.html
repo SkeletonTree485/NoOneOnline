@@ -63,13 +63,15 @@
             <span translate="no" class="divider">|</span>
             <a href="https://www.no1online.cz/downloads">Archiv</a>
             <span translate="no" class="divider">|</span>
-            <a translate="no" href="https://no1online.cz/rules">Pravidla</a>
+            <a href="https://no1online.cz/rules">Pravidla</a>
         </nav>
     </header>
 
     <div class="content">
         <div>
             <img class="img-logo" src="https://www.no1online.cz/assets/logo/NoOneO-logo-large.png" alt="NoOneOnline Logo">
+            <img class="img-logo-mobile" src="https://www.no1online.cz/assets/logo/No1O-logo-big-mobile.png" 
+            alt="NoOneOnline Logo">
             <!--   ADD MOBILE ICON -> N0/1
                                       ONLINE              -->
         </div>
@@ -155,7 +157,7 @@
     </div>
     </div>
     <footer>
-        <p style="font-family: Pixel485;">© 2026 NoOneOnline <br>
+        <p style="font-family: Pixel485">© 2026 NoOneOnline <br>
         <a href="mailto:admin@no1online.cz">admin@no1online.cz</a></p>
     </footer>
 
@@ -211,12 +213,12 @@
                 statusEl.className = "status-offline";
             }
 
-            versionEl.textContent = data.version || "1.X.X";
+            versionEl.textContent = data.version || "N/A";
             playersEl.textContent = data.players
                 ? `${data.players.online}/${data.players.max}`
                 : "N/A";
 
-            iconEl.src = data.icon || "";
+            iconEl.src = data.icon || "https://www.no1online.cz/assets/logo/No1online-maintenance.png";
         } catch (error) {
             document.getElementById("error-message").textContent =
                 "Failed to fetch server data. Please try again later.";

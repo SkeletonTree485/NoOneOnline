@@ -288,6 +288,10 @@ footer p {
     image-rendering: pixelated;
 }
 
+.img-logo-mobile {
+    display: none;
+}
+
 .server-icon {
         width: auto;
         height: 100px;
@@ -376,12 +380,15 @@ footer p {
         display: none;
     }
 
-    .img-logo {
+    .img-logo-mobile {
         width: 90%;
         height: auto;
         margin: 1px auto;
         max-width: 100%;
         image-rendering: pixelated;
+        }
+    .img-logo {
+       display: none;
         }
     .nice-container {
         width: 80%;
