@@ -53,17 +53,18 @@ h4 {
 
 p, a {
     color: white;
-    font-family: 'IBM Plex Sans', sans-serif !important;
     font-size: large;
     line-height: 1.5;
 }
 
 p {
     margin-bottom: 30px;
+    font-family: 'IBM Plex Sans', sans-serif !important;
 }
 
 a {
     text-decoration: none;
+    font-family: 'Pixel485', sans-serif !important;
 }
 
 a:hover, .here {
