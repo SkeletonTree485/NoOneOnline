@@ -288,10 +288,6 @@ footer p {
     image-rendering: pixelated;
 }
 
-.img-logo-mobile {
-    display: none;
-}
-
 .server-icon {
         width: auto;
         height: 100px;
@@ -341,13 +337,13 @@ footer p {
 /* ========================
    Mobile Styles
 ======================== */
-@media (min-width: 769px) {
+@media (min-width: 1000px) {
        .img-logo-mobile {
         display: none;
         } 
 }
 
-@media (max-width: 768px) {
+@media (max-width: 999px) {
     .top-bar {
         justify-content: space-between;
         height: 4.125rem;
