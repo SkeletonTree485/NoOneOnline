@@ -341,6 +341,12 @@ footer p {
 /* ========================
    Mobile Styles
 ======================== */
+@media (min-width: 769px) {
+       .img-logo-mobile {
+        display: none;
+        } 
+}
+
 @media (max-width: 768px) {
     .top-bar {
         justify-content: space-between;
